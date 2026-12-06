@@ -1,0 +1,36 @@
+{
+  "themes": [
+    {
+      "id": "dalbaragi",
+      "label": "달바라기",
+      "line": "하늘을 가득 채운 보름달, 그 아래서 달을 올려다보는 작은 아이",
+      "meta": "2015 · 캔버스에 혼합재료 · 8호P",
+      "image": "assets/paintings/hero_moon.jpg",
+      "alt": "화면 위쪽을 채운 주황빛 보름달과 눈 덮인 전나무 숲, 빨간 옷의 아이"
+    },
+    {
+      "id": "seolguk_hero",
+      "label": "눈 덮인 설국",
+      "line": "함박눈 내리는 언덕, 잎 진 나무 곁에 불빛이 켜진 작은 집",
+      "meta": "2016 · 캔버스에 혼합재료 · 10호F",
+      "image": "assets/paintings/hero_snow.jpg",
+      "alt": "함박눈 내리는 언덕을 걷는 사람과 멀리 보이는 집"
+    },
+    {
+      "id": "haengbok_stroll",
+      "label": "달빛 산책",
+      "line": "달빛 아래 꽃나무가 피어나고, 작은 사람이 쉬어 가는 노란 언덕",
+      "meta": "2017 · 캔버스에 혼합재료 · 8호",
+      "image": "assets/paintings/item_9044_4b_600.jpg",
+      "alt": "군청색 밤하늘의 황금빛 달과 푸른 꽃송이가 핀 커다란 나무"
+    },
+    {
+      "id": "green_paradise_20",
+      "label": "초록빛 낙원",
+      "line": "안개처럼 번진 초록빛 하늘 아래, 긴 그림자를 끌며 길을 지나는 사람들",
+      "meta": "2015 · 캔버스에 아크릴 · 20호P",
+      "image": "assets/paintings/hero_green.jpg",
+      "alt": "초록 들판 위 키 큰 나무와 자전거를 타는 사람"
+    }
+  ]
+}

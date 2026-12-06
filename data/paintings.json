@@ -1,0 +1,332 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "label": "전체 작품"
+    },
+    {
+      "id": "dongsim",
+      "label": "동심으로의 초대"
+    },
+    {
+      "id": "haengbok",
+      "label": "행복으로의 초대"
+    },
+    {
+      "id": "seolguk",
+      "label": "雪國으로의 초대"
+    },
+    {
+      "id": "paradise",
+      "label": "초록빛 낙원"
+    },
+    {
+      "id": "books",
+      "label": "출판·삽화"
+    }
+  ],
+  "paintings": [
+    {
+      "id": "dalbaragi",
+      "category": "dongsim",
+      "featured": true,
+      "title": "달바라기",
+      "titleEn": "Yearning for the Moon",
+      "year": "2015",
+      "size": "38 × 45.5 cm (8호P)",
+      "material": "캔버스에 혼합재료",
+      "image": "assets/paintings/hero_moon.jpg",
+      "dim": [
+        742,
+        900
+      ],
+      "detailImages": [
+        "assets/paintings/hero_moon.jpg"
+      ],
+      "desc": "화면 위쪽을 가득 채운 주황빛 보름달 아래, 눈 덮인 전나무 숲과 통나무집이 고요히 자리합니다. 빨간 외투를 입은 작은 아이가 달을 올려다보며 말을 건넵니다.",
+      "note": "거대한 달의 마티에르와 순백의 눈밭을 대비해, 말없이 품어주는 유년의 밤을 한 장의 그림책 표지처럼 구성한 대표작입니다.",
+      "history": "개인 아카이브 · artlife.kr 정식 소장 문의 가능",
+      "features": [
+        "주황빛 대형 보름달",
+        "눈 덮인 전나무",
+        "빨간 옷의 아이",
+        "통나무집"
+      ]
+    },
+    {
+      "id": "seolguk_hero",
+      "category": "seolguk",
+      "title": "눈 덮인 설국",
+      "titleEn": "Snow-Covered Village",
+      "year": "2016",
+      "size": "45.5 × 53 cm (10호F)",
+      "material": "캔버스에 혼합재료",
+      "image": "assets/paintings/hero_snow.jpg",
+      "dim": [
+        720,
+        900
+      ],
+      "detailImages": [
+        "assets/paintings/hero_snow.jpg"
+      ],
+      "desc": "함박눈이 소복이 내려앉은 언덕 위로 길이 열리고, 잎 진 나무 곁에 따뜻한 불빛이 켜진 작은 집이 보입니다.",
+      "note": "조감 시선으로 언덕의 완만한 곡선과 설원의 여백을 넓게 펼쳐, 겨울 동화 속 한 장면에 들어선 듯한 정적을 담았습니다.",
+      "history": "설국 연작 대표작 · artlife.kr 소장 문의 가능",
+      "features": [
+        "함박눈",
+        "눈 덮인 언덕",
+        "불빛 켜진 집",
+        "조감 구도"
+      ]
+    },
+    {
+      "id": "dongsim_daeboreum",
+      "category": "dongsim",
+      "title": "동심으로의 초대 — 대보름달",
+      "titleEn": "Invitation to Innocence — Full Moon",
+      "year": "2013",
+      "size": "41 × 53 cm (10호P)",
+      "material": "캔버스에 혼합재료",
+      "image": "assets/paintings/daeboreum_crop.jpg",
+      "dim": [
+        343,
+        443
+      ],
+      "detailImages": [
+        "assets/paintings/daeboreum_crop.jpg",
+        "assets/paintings/item_4999_1475484492-74-2.jpg",
+        "assets/paintings/item_4999_1475484492-77-3.jpg"
+      ],
+      "desc": "푸른 밤하늘에 커다란 보름달이 걸리고, 초록 언덕 위에 붉은 잎을 활짝 펼친 나무가 한 그루 서 있습니다. 풀밭의 굽은 길 끝에는 작은 집이 보이고, 나무 아래에서 흰 강아지가 뛰어놉니다.",
+      "note": "불필요한 묘사를 생략하고 달과 나무, 언덕의 면 분할에 집중하여 동화적 서정과 현대회화의 간결함을 함께 살렸습니다.",
+      "history": "2013년 제작 · artlife.kr 정식 감정 원화",
+      "features": [
+        "황금빛 보름달",
+        "붉은 잎의 나무",
+        "초록 언덕",
+        "흰 강아지"
+      ]
+    },
+    {
+      "id": "green_paradise_20",
+      "category": "paradise",
+      "featured": true,
+      "title": "초록빛 낙원 (대작 20호)",
+      "titleEn": "Green Paradise (20P)",
+      "year": "2015",
+      "size": "52.5 × 72.5 cm (20호P)",
+      "material": "캔버스에 아크릴",
+      "image": "assets/paintings/hero_green.jpg",
+      "dim": [
+        643,
+        900
+      ],
+      "detailImages": [
+        "assets/paintings/hero_green.jpg"
+      ],
+      "desc": "안개처럼 번진 연둣빛 하늘 아래 키 큰 나무 세 그루가 긴 그림자를 드리웁니다. 흰 길 위로 강아지와 빨간 옷의 아이, 자전거 탄 사람이 나란히 지나갑니다.",
+      "note": "20호 대형 화면에 맑은 연두와 깊은 초록을 겹겹이 올리고, 길 위의 작은 인물들로 시간의 여유와 평화를 그려냈습니다.",
+      "history": "2015년 대작 · artlife.kr 소장 문의 가능",
+      "features": [
+        "키 큰 나무 세 그루",
+        "긴 그림자",
+        "빨간 옷의 아이",
+        "자전거 탄 사람"
+      ]
+    },
+    {
+      "id": "haengbok_stroll",
+      "category": "haengbok",
+      "title": "행복으로의 초대 — 달빛 산책",
+      "titleEn": "Invitation to Happiness — Moonlight Walk",
+      "year": "2017",
+      "size": "35.5 × 45 cm (8호)",
+      "material": "캔버스에 혼합재료",
+      "image": "assets/paintings/item_9044_4b_600.jpg",
+      "dim": [
+        600,
+        764
+      ],
+      "detailImages": [
+        "assets/paintings/item_9044_4b_600.jpg",
+        "assets/paintings/item_9044_41.jpg",
+        "assets/paintings/item_9044_42.jpg",
+        "assets/paintings/item_9044_43.jpg"
+      ],
+      "desc": "군청색 밤하늘 아래 황금빛 보름달이 뜨고, 푸른 꽃송이가 흐드러진 커다란 나무가 가지를 뻗습니다. 노란 언덕 위 작은 인물과 흰 건물이 나무 그늘에 자리합니다.",
+      "note": "노란 언덕과 군청 하늘의 보색 대비가 화면에 온기를 불어넣으며, 액자 설치 시 공간의 중심이 되는 작품입니다.",
+      "history": "2017년 제작 · artlife.kr 정식 감정 원화",
+      "features": [
+        "황금빛 달",
+        "푸른 꽃송이 나무",
+        "군청색 밤하늘",
+        "노란 언덕"
+      ]
+    },
+    {
+      "id": "haengbok_moonlight",
+      "category": "haengbok",
+      "title": "행복으로의 초대 — 달밤의 온기",
+      "titleEn": "Invitation to Happiness — Moonlight Haven",
+      "year": "2017",
+      "size": "33 × 45 cm (8호P)",
+      "material": "캔버스에 혼합재료",
+      "image": "assets/paintings/item_9051_3b_600.jpg",
+      "dim": [
+        600,
+        807
+      ],
+      "detailImages": [
+        "assets/paintings/item_9051_3b_600.jpg",
+        "assets/paintings/item_9051_31.jpg",
+        "assets/paintings/item_9051_32.jpg",
+        "assets/paintings/item_9051_33.jpg"
+      ],
+      "desc": "도톰한 질감의 짙은 밤하늘에 노란 달이 떠 있습니다. 창문이 빼곡한 흰 건물 곁 풀언덕에서 분홍 옷의 아이가 흰 강아지, 키 큰 붉은 꽃과 함께 팔을 벌려 춤춥니다.",
+      "note": "두터운 아크릴과 혼합재료의 마티에르로 밤공기의 결을 살리고, 아이와 꽃의 붉은빛으로 생동감을 더했습니다.",
+      "history": "2017년 제작 · artlife.kr 정식 감정 원화",
+      "features": [
+        "노란 달",
+        "분홍 옷의 아이",
+        "흰 강아지",
+        "키 큰 붉은 꽃"
+      ]
+    },
+    {
+      "id": "seolguk_winter",
+      "category": "seolguk",
+      "title": "雪國으로의 초대 — 설국의 침묵",
+      "titleEn": "Invitation to Snow Country",
+      "year": "2017",
+      "size": "45.5 × 38 cm (8호F)",
+      "material": "캔버스에 혼합재료",
+      "image": "assets/paintings/item_9042_1b_600.jpg",
+      "dim": [
+        600,
+        714
+      ],
+      "detailImages": [
+        "assets/paintings/item_9042_1b_600.jpg",
+        "assets/paintings/item_9042_11.jpg",
+        "assets/paintings/item_9042_12.jpg",
+        "assets/paintings/item_9042_13.jpg"
+      ],
+      "desc": "군청색 밤하늘에 초승달이 걸리고, 굽이진 길이 난 순백의 설원이 화면 대부분을 채웁니다. 먼 마을 지붕에서 연기가 오르고, 눈 위에는 작은 인물들이 흩어져 있습니다.",
+      "note": "화면의 3분의 2를 차지하는 흰 설원의 여백 속에 작은 연기와 발걸음을 배치해 겨울밤의 고요함을 극대화했습니다.",
+      "history": "2017년 제작 · artlife.kr 정식 감정 원화",
+      "features": [
+        "초승달",
+        "굽이진 눈길",
+        "마을의 연기",
+        "순백의 설원"
+      ]
+    },
+    {
+      "id": "green_paradise_10",
+      "category": "paradise",
+      "title": "초록빛 낙원 — 풍요의 대지",
+      "titleEn": "Green Paradise — Land of Abundance",
+      "year": "2013",
+      "size": "45.5 × 53 cm (10호F)",
+      "material": "캔버스에 혼합재료",
+      "image": "assets/paintings/item_5000_1475484586-65-0.jpg",
+      "dim": [
+        500,
+        595
+      ],
+      "detailImages": [
+        "assets/paintings/item_5000_1475484586-65-0.jpg",
+        "assets/paintings/item_5000_1475484586-60-2.jpg",
+        "assets/paintings/item_5000_1475484586-80-3.jpg"
+      ],
+      "desc": "군청색 바탕을 가르며 하늘빛 줄기가 길게 뻗고, 위에서는 초록 잎이 장막처럼 드리웁니다. 거친 풀빛 언덕 위에 연둣빛 건물과 작은 인물이 서 있습니다.",
+      "note": "수직으로 뻗은 나무 줄기와 수평의 언덕이 교차하는 기하학적 구도로 대지의 생명력을 표현했습니다.",
+      "history": "2013년 제작 · artlife.kr 정식 감정 원화",
+      "features": [
+        "하늘빛 나무 줄기",
+        "초록 잎의 장막",
+        "연둣빛 건물",
+        "거친 풀 질감"
+      ]
+    },
+    {
+      "id": "dongsim_winter_fairy",
+      "category": "dongsim",
+      "title": "동심으로의 초대 — 겨울동화",
+      "titleEn": "Invitation to Innocence — Winter Fairy Tale",
+      "year": "2012",
+      "size": "38 × 45.5 cm (8호P)",
+      "material": "캔버스에 혼합재료",
+      "image": "assets/paintings/item_4312_1451893520-22-0.jpg",
+      "dim": [
+        405,
+        529
+      ],
+      "detailImages": [
+        "assets/paintings/item_4312_1451893520-22-0.jpg"
+      ],
+      "desc": "별이 흩뿌려진 밤하늘에 하얀 달이 뜨고, 눈 덮인 언덕이 완만하게 펼쳐집니다. 멀리 붉은 지붕이 보이고, 눈길 위를 작은 사람들이 걸어갑니다.",
+      "note": "어린 시절 창밖으로 바라보던 겨울밤의 풍경을 맑은 색면과 점묘 같은 별빛으로 되살린 작품입니다.",
+      "history": "2012년 제작 · artlife.kr 소장 문의 가능",
+      "features": [
+        "별 가득한 하늘",
+        "하얀 달",
+        "눈 덮인 언덕",
+        "멀리 붉은 지붕"
+      ]
+    },
+    {
+      "id": "dongsim_chodae_master",
+      "category": "dongsim",
+      "title": "동심으로의 초대 (원화 10호)",
+      "titleEn": "Invitation to Innocence (10P)",
+      "year": "2015",
+      "size": "40.8 × 53 cm (10호P)",
+      "material": "캔버스에 혼합재료",
+      "image": "assets/paintings/dongsim_chodae_10hoP.jpg",
+      "dim": [
+        450,
+        588
+      ],
+      "detailImages": [
+        "assets/paintings/dongsim_chodae_10hoP.jpg"
+      ],
+      "desc": "하늘을 가득 채운 주황빛 달 아래, 눈 덮인 언덕에 잎 진 하얀 나무가 한 그루 서 있습니다. 빨간 옷의 아이와 흰 강아지가 그 곁에 있습니다.",
+      "note": "심만기 화백의 시그니처 모티프인 보름달·하얀 나무·빨간 외투의 아이·흰 강아지가 한 화면에 모인 원화입니다.",
+      "history": "2015년 제작 · artlife.kr 정식 소장 문의 가능",
+      "features": [
+        "주황빛 보름달",
+        "잎 진 하얀 나무",
+        "빨간 옷의 아이",
+        "흰 강아지"
+      ]
+    },
+    {
+      "id": "haengbok_poppy",
+      "category": "haengbok",
+      "title": "행복으로의 초대 — 양귀비 언덕",
+      "titleEn": "Invitation to Happiness — Poppy Hill",
+      "year": "2017",
+      "size": "35.5 × 45 cm (8호)",
+      "material": "캔버스에 혼합재료",
+      "image": "assets/paintings/item_9043_2b_700.jpg",
+      "dim": [
+        700,
+        886
+      ],
+      "detailImages": [
+        "assets/paintings/item_9043_2b_700.jpg",
+        "assets/paintings/item_9043_21.jpg"
+      ],
+      "desc": "짙은 하늘에 푸른 회색의 커다란 달이 떠 있고, 노란 언덕 위로 길이 굽이쳐 오릅니다. 길 위에는 작은 인물들이, 언덕 너머에는 붉은 지붕의 집이 보입니다.",
+      "note": "노란 언덕을 따라 시선이 자연스럽게 붉은 지붕의 집으로 이어지도록 곡선 리듬을 설계한 작품입니다.",
+      "history": "2017년 제작 · artlife.kr 정식 감정 원화",
+      "features": [
+        "회청색 거대한 달",
+        "노란 언덕",
+        "굽이진 길",
+        "붉은 지붕의 집"
+      ]
+    }
+  ]
+}

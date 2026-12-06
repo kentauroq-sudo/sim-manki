@@ -1,8 +1,33 @@
 // 심만기 화백 포트폴리오 — 화면 구성 및 인터랙션
-// 작품·도서·연보는 모두 data.js 에서 읽어 옵니다.
+// 작품·도서·연보는 data/*.json (Pages CMS 연동)에서 읽어 옵니다.
 
-(function () {
-  const D = ARTIST_DATA;
+(async function () {
+  const cleanPath = (p) => String(p ?? '').replace(/^\/+/, '');
+
+  async function loadSiteData() {
+    const [paintingsData, booksData, heroData, siteData] = await Promise.all([
+      fetch('data/paintings.json').then((r) => r.json()),
+      fetch('data/books.json').then((r) => r.json()),
+      fetch('data/hero.json').then((r) => r.json()),
+      fetch('data/site.json').then((r) => r.json())
+    ]);
+    return {
+      ...siteData,
+      categories: paintingsData.categories || [],
+      paintings: paintingsData.paintings || [],
+      books: booksData.books || [],
+      themes: heroData.themes || []
+    };
+  }
+
+  let D;
+  try {
+    D = await loadSiteData();
+  } catch (err) {
+    console.error('포트폴리오 데이터를 불러오지 못했습니다:', err);
+    return;
+  }
+
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) =>
     String(s ?? '').replace(/[&<>"']/g, (c) => ({
@@ -31,11 +56,11 @@
   let themeToken = 0;
 
   function applyTheme(t) {
-    heroImg.src = t.image;
-    heroImg.alt = t.alt;
+    heroImg.src = cleanPath(t.image);
+    heroImg.alt = t.alt || t.label;
     heroCap.textContent = t.label;
-    heroMeta.textContent = t.meta;
-    heroSub.textContent = t.line;
+    heroMeta.textContent = t.meta || '';
+    heroSub.textContent = t.line || '';
     themesBox.querySelectorAll('.theme-chip').forEach((b) =>
       b.setAttribute('aria-pressed', String(b.dataset.id === t.id))
     );
@@ -57,7 +82,7 @@
 
     if (document.startViewTransition && !reducedMotion()) {
       const pre = new Image();
-      pre.src = t.image;
+      pre.src = cleanPath(t.image);
       const done = () => {
         if (token !== themeToken) return;
         withViewTransition(() => applyTheme(t));
@@ -69,7 +94,7 @@
 
     hero.classList.add('fading');
     const pre = new Image();
-    pre.src = t.image;
+    pre.src = cleanPath(t.image);
     themeTimer = setTimeout(() => {
       if (token !== themeToken) return;
       applyTheme(t);
@@ -88,54 +113,62 @@
   applyTheme(D.themes[0]);
 
   /* ---------- 통합 작품 목록 (회화 + 대표 출판 도서) ---------- */
-  const paintingItems = D.paintings.map((p) => ({
-    id: p.id,
-    kind: 'painting',
-    category: p.category,
-    featured: Boolean(p.featured),
-    title: p.title,
-    en: p.titleEn,
-    year: p.year,
-    size: p.size,
-    image: p.image,
-    dim: p.dim,
-    desc: p.desc,
-    note: p.note,
-    tags: p.features || [],
-    meta: [
-      ['제작연도', p.year + '년'],
-      ['크기', p.size],
-      ['재료', p.material],
-      ['소장 안내', p.history || 'artlife.kr 정식 소장 문의 가능']
-    ],
-    sub: p.detailImages && p.detailImages.length > 1 ? '작품 원본 및 액자·세부 컷' : '',
-    images: p.detailImages && p.detailImages.length ? p.detailImages : [p.image],
-    cta: true
-  }));
+  const paintingItems = D.paintings.map((p) => {
+    const mainImg = cleanPath(p.image);
+    const details = (p.detailImages && p.detailImages.length ? p.detailImages : [mainImg]).map(cleanPath);
+    return {
+      id: p.id,
+      kind: 'painting',
+      category: p.category,
+      featured: Boolean(p.featured),
+      title: p.title,
+      en: p.titleEn || '',
+      year: p.year || '',
+      size: p.size || '',
+      image: mainImg,
+      dim: Array.isArray(p.dim) && p.dim.length === 2 ? p.dim : null,
+      desc: p.desc || '',
+      note: p.note || '',
+      tags: p.features || [],
+      meta: [
+        ['제작연도', p.year ? p.year + '년' : ''],
+        ['크기', p.size || ''],
+        ['재료', p.material || ''],
+        ['소장 안내', p.history || 'artlife.kr 정식 소장 문의 가능']
+      ],
+      sub: details.length > 1 ? '작품 원본 및 액자·세부 컷' : '',
+      images: details,
+      cta: true
+    };
+  });
 
-  const featuredBookItems = D.books.filter((b) => b.cover).map((b) => ({
-    id: b.id,
-    kind: 'book',
-    category: 'books',
-    featured: false,
-    title: b.title,
-    en: b.role,
-    year: b.year || '',
-    size: b.publisher,
-    image: b.cover,
-    dim: [480, 640],
-    desc: b.desc,
-    note: b.note || '',
-    tags: ['출판 삽화', b.publisher],
-    meta: [
-      ['역할', b.role],
-      ['출판사', b.publisher],
-      ['출간', b.year ? b.year + '년' : '']
-    ],
-    sub: '표지 및 책 속 삽화 페이지',
-    images: [b.cover].concat(b.samples || []),
-    cta: false
-  }));
+  const featuredBookItems = D.books.filter((b) => b.cover).map((b) => {
+    const coverImg = cleanPath(b.cover);
+    const samples = (b.samples || []).map(cleanPath);
+    return {
+      id: b.id || b.title,
+      kind: 'book',
+      category: 'books',
+      featured: false,
+      title: b.title,
+      en: b.role || '',
+      year: b.year || '',
+      size: b.publisher || '',
+      image: coverImg,
+      dim: [480, 640],
+      desc: b.desc || '',
+      note: b.note || '',
+      tags: ['출판 삽화', b.publisher].filter(Boolean),
+      meta: [
+        ['역할', b.role || ''],
+        ['출판사', b.publisher || ''],
+        ['출간', b.year ? b.year + '년' : '']
+      ],
+      sub: '표지 및 책 속 삽화 페이지',
+      images: [coverImg].concat(samples),
+      cta: false
+    };
+  });
 
   const allWorks = paintingItems.concat(featuredBookItems);
 
@@ -166,12 +199,13 @@
         ? `${w.size}${w.year ? ' · ' + w.year + '년' : ''}`
         : `${w.year}년 · ${w.size}`;
 
+      const dimAttr = w.dim ? ` width="${w.dim[0]}" height="${w.dim[1]}"` : '';
       if (isSpread) {
         pairCount = 0;
         return `
           <button class="work-spread" type="button" data-i="${i}" aria-label="${esc(w.title)} 펼침면 상세 보기">
             <span class="work-frame">
-              <img src="${w.image}" alt="${esc(w.title)}" width="${w.dim[0]}" height="${w.dim[1]}" loading="lazy" decoding="async">
+              <img src="${w.image}" alt="${esc(w.title)}"${dimAttr} loading="lazy" decoding="async">
             </span>
             <span class="work-copy">
               <span class="work-series">${esc(seriesText)}</span>
@@ -190,7 +224,7 @@
       return `
         <button class="work-item ${spanClass}" type="button" data-i="${i}" aria-label="${esc(w.title)} 상세 보기">
           <span class="work-frame">
-            <img src="${w.image}" alt="${esc(w.title)}" width="${w.dim[0]}" height="${w.dim[1]}" loading="lazy" decoding="async">
+            <img src="${w.image}" alt="${esc(w.title)}"${dimAttr} loading="lazy" decoding="async">
           </span>
           <span class="work-series">${esc(seriesText)}</span>
           <span class="work-title">${esc(w.title)}</span>
