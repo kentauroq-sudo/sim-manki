@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>심만기(沈萬基) 화백 — 동심으로의 초대</title>
+  <meta name="description" content="동심(童心)의 작가 심만기 화백의 공식 포트폴리오. 조감기법 회화 연작, 조선왕조 500년사와 300여 권의 동화 삽화, 60년 화업의 기록을 만나보세요.">
+  <meta name="theme-color" content="#FAF7F2">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="심만기(沈萬基) 화백 — 동심으로의 초대">
+  <meta property="og:description" content="갈 수 없는 그 시절, 그 향기를 다시 만나다. 동심의 작가 심만기 화백의 공식 포트폴리오.">
+  <meta property="og:image" content="https://kentauroq-sudo.github.io/sim-manki/assets/og.jpg">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='10' fill='%23B65A43'/%3E%3Ctext x='50' y='65' font-size='44' font-family='serif' font-weight='bold' fill='%23FAF7F2' text-anchor='middle'%3E萬基%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+  <a class="skip" href="#works">작품 서재로 건너뛰기</a>
+
+  <header class="masthead" id="bar">
+    <div class="masthead-inner">
+      <a class="brand" href="#top" aria-label="심만기 화백 처음으로">
+        <span class="seal" aria-hidden="true">萬基</span>
+        <span class="brand-text">
+          <span class="brand-name">심만기</span>
+          <span class="brand-hanja">沈萬基</span>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="주요 메뉴">
+        <a href="#works">작품 서재</a>
+        <a href="#story">작가와 작업실</a>
+        <a href="#career">출판과 연보</a>
+        <a class="nav-cta" href="#contact">출간·소장 문의</a>
+      </nav>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">메뉴</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. 첫 화면: 책 표지 같은 비대칭 레이아웃 -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">
+            <span class="line">갈 수 없는 그 시절,</span>
+            <span class="line">그 향기를 다시 만나다</span>
+          </h1>
+          <p class="hero-sub" id="hero-sub"></p>
+          <p class="hero-facts">동화 삽화와 서양화로 이어 온 60여 년의 화업. 개인전 15회, 국내외 그룹전 200여 회, 300여 권의 동화 전집에 담긴 동심의 기록입니다.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">작품 서재 열기</a>
+            <a class="btn btn-quiet" href="#story">작가 노트 읽기</a>
+          </div>
+          <div class="hero-index" id="themes" role="group" aria-label="대표작 고르기"></div>
+        </div>
+
+        <figure class="cover-stage">
+          <button class="cover-plate" id="hero-plate" type="button" aria-label="대표 작품 크게 보기">
+            <span class="plate-mat">
+              <img id="hero-img" alt="" width="742" height="900" fetchpriority="high" decoding="async">
+            </span>
+          </button>
+          <figcaption class="plate-caption">
+            <span id="hero-cap" class="plate-title"></span>
+            <span id="hero-meta" class="plate-meta"></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. 작품 서재: 그림책 펼침면(Spread)과 비대칭 그리드 -->
+    <section class="section section-works" id="works" aria-labelledby="works-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 id="works-title">작품 서재</h2>
+            <p class="lede">그림책의 펼침면처럼 회화 원화와 출판 삽화를 한데 모았습니다. 작품을 누르면 줄거리와 작업 노트, 소장·출간 이력이 책장처럼 열립니다.</p>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="연작 분류"></div>
+        </div>
+
+        <div class="spread-grid" id="gallery"></div>
+      </div>
+    </section>
+
+    <!-- 3. 작가 소개 & 작업실: 잡지 인터뷰 기사 레이아웃 -->
+    <section class="section section-story" id="story" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="editorial-grid">
+          <aside class="editorial-aside">
+            <h2 id="story-title">화가의 고백,<br>순수를 향한 여정</h2>
+            <p class="poem" id="poem"></p>
+            <figure class="studio-figure">
+              <img src="assets/paintings/dongsim_chodae_10hoP.jpg" alt="주황빛 보름달 아래 눈 덮인 언덕과 하얀 나무, 빨간 옷의 아이와 흰 강아지가 담긴 심만기 화백의 원화 동심으로의 초대" loading="lazy" decoding="async">
+              <figcaption>『동심으로의 초대』 · 2015, 캔버스에 혼합재료 (10호P)</figcaption>
+            </figure>
+          </aside>
+
+          <div class="editorial-article">
+            <div class="article-body" id="note-body"></div>
+
+            <div class="process-block">
+              <h3>작업실 노트와 화풍</h3>
+              <dl class="process-list" id="traits"></dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 출판과 연보 -->
+    <section class="section section-career" id="career" aria-labelledby="career-title">
+      <div class="wrap">
+        <div class="section-head single">
+          <div>
+            <h2 id="career-title">출판 전집과 화업 연보</h2>
+            <p class="lede">1960년대 『아리랑』·『소년세계』에서 중학교 국사교과서, 300여 권의 동화 전집, 뉴욕 UN 본부 초대전까지 걸어온 기록입니다.</p>
+          </div>
+        </div>
+
+        <div class="bookshelf-block">
+          <h3 class="subhead">주요 출판·전집 목록</h3>
+          <ol class="series-ledger" id="series"></ol>
+        </div>
+
+        <div class="career-grid">
+          <div class="career-side">
+            <h3 class="subhead">학력과 주요 이력</h3>
+            <div class="profile" id="profile"></div>
+          </div>
+          <div>
+            <h3 class="subhead">연보 (1942 — 현재)</h3>
+            <ol class="timeline" id="timeline"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 출간·강연·소장 문의 -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div class="contact-lead">
+          <h2 id="contact-title">출간·전시·강연 문의</h2>
+          <p class="lede">출판사 원고·삽화 협업, 미술관 및 기관 전시·강연, 그리고 원화 정식 감정 및 소장에 관한 문의를 정중히 받습니다.</p>
+          <div class="contact-actions">
+            <button class="btn btn-primary" id="copy-email-btn" type="button">이메일 주소 복사</button>
+            <a class="btn btn-quiet" id="contact-btn" href="https://artlife.kr" target="_blank" rel="noopener noreferrer">artlife.kr 화랑 보기</a>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <dl class="contact-ledger" id="contact-list"></dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap colophon-inner">
+      <p>© 1942–2026 심만기(沈萬基). 모든 회화 및 삽화 작품의 저작권은 작가에게 있습니다.</p>
+      <a href="#top" class="back-top">맨 위로</a>
+    </div>
+  </footer>
+
+  <!-- 하단 은은한 읽기 진행선 -->
+  <div class="reading-line" aria-hidden="true"><span id="reading-bar"></span></div>
+
+  <!-- 작품 펼침면 상세 보기 (Modern Web Guidance: closedby="any" + top-layer transitions) -->
+  <dialog class="viewer" id="viewer" closedby="any" aria-labelledby="v-title">
+    <div class="viewer-shell">
+      <div class="viewer-topbar">
+        <span class="viewer-counter" id="v-counter"></span>
+        <button class="v-close" id="v-close" type="button" aria-label="상세 보기 닫기">닫기</button>
+      </div>
+
+      <div class="viewer-spread">
+        <div class="viewer-stage" id="v-stage">
+          <img id="v-img" alt="" draggable="false">
+          <button class="v-nav v-prev" id="v-prev" type="button" aria-label="이전 작품">‹</button>
+          <button class="v-nav v-next" id="v-next" type="button" aria-label="다음 작품">›</button>
+        </div>
+
+        <aside class="viewer-page">
+          <div class="v-head">
+            <p class="v-cat" id="v-cat"></p>
+            <h3 id="v-title" tabindex="-1"></h3>
+            <p class="v-en" id="v-en"></p>
+          </div>
+
+          <section class="v-block">
+            <h4>줄거리 · 작품 설명</h4>
+            <p class="v-desc" id="v-desc"></p>
+          </section>
+
+          <section class="v-block" id="v-note-wrap">
+            <h4>작업 노트</h4>
+            <p class="v-note" id="v-note"></p>
+            <ul class="v-tags" id="v-tags"></ul>
+          </section>
+
+          <section class="v-block">
+            <h4>출간 · 소장 이력</h4>
+            <dl class="v-meta" id="v-meta"></dl>
+          </section>
+
+          <div class="v-cuts" id="v-cuts" hidden>
+            <p class="v-sub" id="v-sub"></p>
+            <div class="v-thumbs" id="v-thumbs" role="group" aria-label="작품 및 내지 컷 선택"></div>
+          </div>
+
+          <div class="v-footer">
+            <a class="btn btn-primary v-cta" id="v-cta" href="https://artlife.kr" target="_blank" rel="noopener noreferrer">이 작품 소장 문의</a>
+            <p class="v-hint">그림을 누르면 2배로 확대됩니다. 방향키(← →)로 다음 작품을 넘겨볼 수 있습니다.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="data.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
