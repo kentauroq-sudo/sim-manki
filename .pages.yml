@@ -1,284 +1,267 @@
 # Pages CMS 설정 (https://app.pagescms.org)
-# GitHub 계정으로 로그인해 작품 사진 업로드 및 내용을 직접 수정할 수 있습니다.
 
 media:
   - name: paintings
-    label: 회화 원화 이미지
+    label: "회화 원화 이미지"
     input: assets/paintings
-    output: assets/paintings
+    output: /assets/paintings
     extensions: [jpg, jpeg, png, webp]
   - name: books
-    label: 출판·도서 이미지
+    label: "출판·도서 이미지"
     input: assets/books
-    output: assets/books
+    output: /assets/books
     extensions: [jpg, jpeg, png, webp]
 
 content:
   - name: paintings
-    label: 회화 작품 관리
+    label: "회화 작품 관리"
     type: file
     path: data/paintings.json
     fields:
       - name: categories
-        label: 작품 연작 분류
+        label: "작품 연작 분류"
         type: object
         list: true
         fields:
           - name: id
-            label: 분류 코드 (영문)
+            label: "분류 코드 (영문)"
             type: string
             required: true
           - name: label
-            label: 분류 이름
+            label: "분류 이름"
             type: string
             required: true
       - name: paintings
-        label: 회화 작품 목록
+        label: "회화 작품 목록"
         type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{fields.title} ({fields.year})"
+        list: true
         fields:
           - name: id
-            label: 작품 ID (영문·숫자)
+            label: "작품 ID (영문·숫자)"
             type: string
             required: true
           - name: category
-            label: 연작 분류
+            label: "연작 분류"
             type: select
+            required: true
             options:
               values:
-                - value: dongsim
-                  label: 동심으로의 초대
-                - value: haengbok
-                  label: 행복으로의 초대
-                - value: seolguk
-                  label: 雪國으로의 초대
-                - value: paradise
-                  label: 초록빛 낙원
-            required: true
+                - { value: dongsim, label: "동심으로의 초대" }
+                - { value: haengbok, label: "행복으로의 초대" }
+                - { value: seolguk, label: "雪國으로의 초대" }
+                - { value: paradise, label: "초록빛 낙원" }
           - name: featured
-            label: 대형 펼침면(Spread)으로 강조 표시
+            label: "대형 펼침면으로 강조 표시"
             type: boolean
             default: false
           - name: title
-            label: 작품 제목
+            label: "작품 제목"
             type: string
             required: true
           - name: titleEn
-            label: 영문 제목
+            label: "영문 제목"
             type: string
           - name: year
-            label: 제작 연도
+            label: "제작 연도"
             type: string
           - name: size
-            label: 크기 (예: 38 × 45.5 cm (8호P))
+            label: "크기 (예: 38 × 45.5 cm, 8호P)"
             type: string
           - name: material
-            label: 재료 (예: 캔버스에 혼합재료)
+            label: "재료 (예: 캔버스에 혼합재료)"
             type: string
           - name: image
-            label: 대표 원화 이미지
+            label: "대표 원화 이미지"
             type: image
+            required: true
             options:
               media: paintings
-            required: true
           - name: detailImages
-            label: 상세 보기 이미지 목록 (첫 번째는 원본, 이후 액자/세부 컷)
+            label: "상세 보기 이미지 목록 (원본 및 액자·세부 컷)"
             type: image
             list: true
             options:
               media: paintings
           - name: desc
-            label: 줄거리 · 작품 설명
+            label: "줄거리 · 작품 설명"
             type: text
           - name: note
-            label: 작업 노트
+            label: "작업 노트"
             type: text
           - name: history
-            label: 소장 · 전시 이력
+            label: "소장 · 전시 이력"
             type: string
           - name: features
-            label: 주요 모티프 태그
+            label: "주요 모티프 태그"
             type: string
             list: true
 
   - name: books
-    label: 출판 · 도서 관리
+    label: "출판 · 도서 관리"
     type: file
     path: data/books.json
     fields:
       - name: books
-        label: 출판 도서 및 전집 목록
+        label: "출판 도서 및 전집 목록"
         type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{fields.title}"
+        list: true
         fields:
           - name: id
-            label: 도서 ID (표지가 있는 대표 도서만 입력)
+            label: "도서 ID (대표 도서만 입력)"
             type: string
           - name: category
-            label: 분류 (대표 도서는 books 입력)
+            label: "분류 (대표 도서는 books 입력)"
             type: string
           - name: title
-            label: 도서명
+            label: "도서명"
             type: string
             required: true
           - name: volumes
-            label: 권수 (예: 총 60권)
+            label: "권수 (예: 총 60권)"
             type: string
           - name: role
-            label: 역할 (예: 심만기 엮음 · 그림)
+            label: "역할 (예: 심만기 엮음 · 그림)"
             type: string
           - name: publisher
-            label: 출판사
+            label: "출판사"
             type: string
           - name: year
-            label: 출간 연도
+            label: "출간 연도"
             type: string
           - name: cover
-            label: 표지 이미지 (선택)
+            label: "표지 이미지"
             type: image
             options:
               media: books
           - name: samples
-            label: 책 속 삽화 이미지 (선택)
+            label: "책 속 삽화 이미지"
             type: image
             list: true
             options:
               media: books
           - name: desc
-            label: 도서 소개
+            label: "도서 소개"
             type: text
           - name: note
-            label: 작업 노트
+            label: "작업 노트"
             type: text
 
   - name: hero
-    label: 첫 화면 대표작
+    label: "첫 화면 대표작"
     type: file
     path: data/hero.json
     fields:
       - name: themes
-        label: 첫 화면에 번갈아 보여줄 대표작 (4점 권장)
+        label: "첫 화면 대표작 목록"
         type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{fields.label}"
+        list: true
         fields:
           - name: id
-            label: 연결할 작품 ID (회화 작품 ID와 동일하게 입력)
+            label: "연결할 작품 ID"
             type: string
             required: true
           - name: label
-            label: 탭 이름
+            label: "탭 이름"
             type: string
             required: true
           - name: line
-            label: 시적인 한 줄 설명
+            label: "시적인 한 줄 설명"
             type: text
             required: true
           - name: meta
-            label: 캡션 정보 (예: 2015 · 캔버스에 혼합재료 · 8호P)
+            label: "캡션 정보 (예: 2015 · 캔버스에 혼합재료 · 8호P)"
             type: string
           - name: image
-            label: 대표 이미지
+            label: "대표 이미지"
             type: image
+            required: true
             options:
               media: paintings
-            required: true
           - name: alt
-            label: 이미지 설명 (접근성용)
+            label: "이미지 설명"
             type: string
 
   - name: site
-    label: 작가 노트 · 연보 · 문의
+    label: "작가 노트 · 연보 · 문의"
     type: file
     path: data/site.json
     fields:
       - name: profile
-        label: 작가 프로필
+        label: "작가 프로필"
         type: object
         fields:
           - name: nameKo
-            label: 이름 (한글)
+            label: "이름 (한글)"
             type: string
           - name: nameHanja
-            label: 이름 (한자)
+            label: "이름 (한자)"
             type: string
           - name: tagline
-            label: 대표 문구
+            label: "대표 문구"
             type: string
           - name: education
-            label: 학력
+            label: "학력"
             type: string
             list: true
           - name: roles
-            label: 주요 이력
+            label: "주요 이력"
             type: string
             list: true
       - name: artistNote
-        label: 작가 노트
+        label: "작가 노트"
         type: object
         fields:
           - name: poem
-            label: 시구
+            label: "시구"
             type: text
           - name: quote
-            label: 핵심 인용구
+            label: "핵심 인용구"
             type: text
           - name: body
-            label: 본문 문단
+            label: "본문 문단"
             type: text
             list: true
       - name: processNotes
-        label: 작업실 노트와 화풍
+        label: "작업실 노트와 화풍"
         type: object
         list: true
         fields:
           - name: title
-            label: 제목
+            label: "제목"
             type: string
           - name: desc
-            label: 설명
+            label: "설명"
             type: text
       - name: timeline
-        label: 화업 연보
+        label: "화업 연보"
         type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{fields.year} — {fields.title}"
+        list: true
         fields:
           - name: year
-            label: 연도
+            label: "연도"
             type: string
           - name: title
-            label: 제목
+            label: "제목"
             type: string
           - name: desc
-            label: 설명
+            label: "설명"
             type: text
       - name: contact
-        label: 출간 · 전시 · 소장 문의
+        label: "출간 · 전시 · 소장 문의"
         type: object
         fields:
           - name: email
-            label: 문의 이메일
+            label: "문의 이메일"
             type: string
           - name: site
-            label: 화랑 웹사이트 주소
+            label: "화랑 웹사이트 주소"
             type: string
           - name: address
-            label: 상설 전시장 주소
+            label: "상설 전시장 주소"
             type: string
           - name: tel
-            label: 대표전화
+            label: "대표전화"
             type: string
           - name: hotline
-            label: 직통 연락처
+            label: "직통 연락처"
             type: string
